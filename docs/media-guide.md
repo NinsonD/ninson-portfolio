@@ -28,3 +28,7 @@ media: {
 The featured panel and project dialog will use the supplied media automatically. Videos have user controls and do not autoplay. Until a media entry exists, a clearly marked illustrative concept is shown. Gallery rows intentionally remain a compact index.
 
 Use WebP or AVIF screenshots where practical, with desktop widths around 1600–2000 pixels. Trim recordings to relevant interactions and omit confidential information. Detailed roles, stack and project copy can be refined in the same project data file.
+
+## Multiple screenshots and a recording
+
+Use `media` for the featured cover and `gallery` for the project details. Skyline Decor provides a working example in `lib/projects.ts`: its cover uses the homepage screenshot, while the gallery includes the supplied 35-second MP4 and four optimized WebP screenshots. Selecting another item unmounts the video so playback stops. Screenshot items include a full-size link; video playback is manual with native controls.

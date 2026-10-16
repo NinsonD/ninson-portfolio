@@ -6,3 +6,6 @@ out/
 !.env.example
 preview/
 dist/
+
+/project-media/
+.vercel/

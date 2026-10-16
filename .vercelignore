@@ -1,0 +1,9 @@
+.git
+.next
+node_modules
+project-media
+preview
+dist
+out
+*.tsbuildinfo
+.env*

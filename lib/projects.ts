@@ -1,13 +1,15 @@
+import { suppliedProjectMedia } from './project-media';
+
 export type ProjectCategory = 'Websites' | 'Applications' | 'Explorations';
 export type ProjectMedia = { kind: 'image' | 'video'; src: string; alt: string; poster?: string };
 export type Project = {
   id: number; slug: string; title: string; category: ProjectCategory;
   label: string; description: string; stack: string[]; url: string;
-  repository: string; featured: boolean; note?: string; media?: ProjectMedia;
+  repository: string; featured: boolean; note?: string; media?: ProjectMedia; gallery?: ProjectMedia[]; mobileGallery?: { src: string; alt: string; width: number; height: number }[];
 };
 
-export const projects: Project[] = [
-  {id:26,slug:'skyline',title:'Skyline Decor',category:'Websites',label:'INTERIORS, MEET INTERFACE.',description:'A digital home for an interior design business. A corporate website bringing its spaces and services into focus.',stack:['Corporate website','Responsive UI'],url:'https://skylinedecor.ae/',repository:'skyline-decor-website',featured:true},
+const projectDetails: Project[] = [
+  {id:26,slug:'skyline',title:'Skyline Decor',category:'Websites',label:'INTERIORS, MEET INTERFACE.',description:'A digital home for an interior design business. A corporate website bringing its spaces and services into focus.',stack:['Corporate website','Responsive UI'],url:'https://skylinedecor.ae/',repository:'skyline-decor-website',featured:true,mobileGallery:[{src:'/projects/skyline/mobile-about.webp',alt:'Skyline Decor mobile about page',width:341,height:723},{src:'/projects/skyline/mobile-journal.webp',alt:'Skyline Decor mobile journal and footer',width:336,height:724}],media:{kind:'image',src:'/projects/skyline/homepage.webp',alt:'Skyline Decor homepage with the Elevating Interior Spaces with Excellence headline'},gallery:[{kind:'video',src:'/projects/skyline/walkthrough.mp4',poster:'/projects/skyline/homepage.webp',alt:'Skyline Decor website walkthrough'},{kind:'image',src:'/projects/skyline/homepage.webp',alt:'Skyline Decor homepage'},{kind:'image',src:'/projects/skyline/featured-projects.webp',alt:'Featured interior projects across the UAE'},{kind:'image',src:'/projects/skyline/project-gallery.webp',alt:'Skyline Decor project gallery'},{kind:'image',src:'/projects/skyline/services.webp',alt:'Skyline Decor interior fit-out services page'}]},
   {id:20,slug:'zentry',title:'Zentry Gaming',category:'Explorations',label:'A LITTLE LESS ORDINARY.',description:'An educational gaming website exploration, built around cinematic presentation, animated titles and playful interactions.',stack:['React','GSAP','Tailwind CSS'],url:'https://zentry-gaming-website-nu.vercel.app/',repository:'Zentry-Gaming-Website',featured:true,note:'Educational recreation and development exploration. Zentry branding and original game assets belong to their respective owners.'},
   {id:40,slug:'namariq-commerce',title:'Al Namariq E-commerce',category:'Applications',label:'BUILT FOR THE BUSINESS OF BUILDING.',description:'An e-commerce experience for Al Namariq, connecting its product offering with online shopping workflows.',stack:['Laravel','E-commerce','PHP'],url:'https://namariqgroup.ae/',repository:'al_namariq_ecommerce',featured:true},
   {id:43,slug:'knauf',title:'Knauf Quotation System',category:'Applications',label:'COMPLEX INPUTS. CLEAR ESTIMATES.',description:'A quotation application for gypsum and partition systems. Bringing technical inputs, calculations and sales documentation into one workflow.',stack:['Next.js','TypeScript','Prisma'],url:'https://knauf-quotation-system.vercel.app/',repository:'KNAUF-QUOTATION-SYSTEM',featured:true,note:'A business application in development, focused on quotation and estimation workflows.'},
@@ -19,5 +21,6 @@ export const projects: Project[] = [
   {id:25,slug:'ark',title:'ARK Packaging Industries',category:'Websites',label:'MANUFACTURING WEBSITE',description:'A responsive corporate presence for a UAE packaging manufacturer.',stack:['Corporate website','Client work'],url:'https://arkpackindustries.com/',repository:'AKG',featured:false},
   {id:21,slug:'mojito',title:'Mojito Cocktails',category:'Explorations',label:'CREATIVE DEVELOPMENT',description:'A cocktail website exploration with a focus on visual presentation.',stack:['Creative development'],url:'https://mojito-cocktails-zv8p.vercel.app/',repository:'Mojito-Cocktails',featured:false},
 ];
+export const projects: Project[] = projectDetails.map(project => ({ ...project, ...suppliedProjectMedia[project.slug] }));
 export const featuredProjects = projects.filter(project => project.featured);
 export const galleryProjects = projects.filter(project => !project.featured);

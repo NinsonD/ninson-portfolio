@@ -26,3 +26,18 @@ At an intermediate transition the original Skyline card had `filter: brightness(
 - TypeScript validation passed. Production build checked before handoff.
 
 This covers the current local version and the tested browser sizes, rather than a claim that every browser/device has been exhaustively tested.
+
+## Dedicated project pages — 2026-10-16
+
+- Production build generated all 11 project routes successfully.
+- Browser verified: home project link to Skyline; next project navigation; All work returning to the work anchor; mobile Skyline page at 390px; motion-off project navigation; no browser errors during inspected navigation.
+- Corrected scroll retention between projects by using native Next navigation scroll handling and resetting the position behind the transition curtain.
+- Remaining projects intentionally retain placeholder visuals pending the user's screenshots and recordings.
+
+- Autoplay update: browser confirmed muted looping playback without a click (time advanced to 7.69s), then paused offscreen. Native playback controls and a labelled pause button remain available. Browser reported no warnings or errors for Skyline during the checked scroll sequence.
+
+## Current uploads integrated
+
+Added five complete media sets alongside Skyline: Zentry Gaming, Mojito Cocktails, ARK Packaging Industries, Al Namariq Group and Knauf Quotation System. Each set contains four desktop screenshots, two mobile screenshots and one recording. PNG originals (18.47 MB) were converted to WebP (3.02 MB); videos retain their supplied MP4 files.
+
+Production build passed for all 11 routes. Browser checks confirmed autoplay with no playback errors for Mojito, ARK, Al Namariq Group and Knauf. Knauf mobile frames loaded at 390px with no horizontal overflow. All generated media references resolve to files.
