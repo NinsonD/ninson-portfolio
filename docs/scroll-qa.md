@@ -41,3 +41,7 @@ This covers the current local version and the tested browser sizes, rather than 
 Added five complete media sets alongside Skyline: Zentry Gaming, Mojito Cocktails, ARK Packaging Industries, Al Namariq Group and Knauf Quotation System. Each set contains four desktop screenshots, two mobile screenshots and one recording. PNG originals (18.47 MB) were converted to WebP (3.02 MB); videos retain their supplied MP4 files.
 
 Production build passed for all 11 routes. Browser checks confirmed autoplay with no playback errors for Mojito, ARK, Al Namariq Group and Knauf. Knauf mobile frames loaded at 390px with no horizontal overflow. All generated media references resolve to files.
+
+## iOS symbol rendering — 2026-10-17
+
+Replaced Unicode arrow and starburst ornaments with inline SVGs across the wordmark, marquee, footer, project pages, route curtain, and placeholder visuals. Preview hover captions now use a real SVG arrow rather than CSS text. Production build passed. At 390px the header contains an SVG arrow and all six marquee separators are SVGs, with no emoji-prone text remaining in those elements and no horizontal overflow. This check used a responsive browser viewport; a physical iPhone was not available.
