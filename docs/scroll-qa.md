@@ -45,3 +45,9 @@ Production build passed for all 11 routes. Browser checks confirmed autoplay wit
 ## iOS symbol rendering — 2026-10-17
 
 Replaced Unicode arrow and starburst ornaments with inline SVGs across the wordmark, marquee, footer, project pages, route curtain, and placeholder visuals. Preview hover captions now use a real SVG arrow rather than CSS text. Production build passed. At 390px the header contains an SVG arrow and all six marquee separators are SVGs, with no emoji-prone text remaining in those elements and no horizontal overflow. This check used a responsive browser viewport; a physical iPhone was not available.
+
+## Cloud / DevOps profile update — 2026-10-27
+
+Added Cloud & DevOps Engineer alongside Full Stack Developer in the hero, intro, About, contact, transition footer and page metadata. Added Linux, Docker, GitHub CI/CD, cloud hosting, DNS/SSL and server-support icon tiles. Infrastructure responsibilities remain under the existing Al Namariq role; its start date is corrected to the user's previously confirmed July 2025. Scope reflects the previously confirmed two-person IT team, Oracle-hosted Frappe and local Focus server support, without introducing unconfirmed cloud vendors or certifications.
+
+Production build passed. Browser checked the headline and Cloud & DevOps group at 390px, with all new logos loaded, no horizontal overflow and no console errors. Desktop layout also reviewed.

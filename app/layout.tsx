@@ -3,11 +3,11 @@ import './globals.css';
 import PageTransitions from '@/components/PageTransitions';
 
 export const metadata: Metadata = {
-  title: 'Ninson Dobiyas — Full Stack Developer',
-  description: 'Full stack developer based in Dubai. Building animated websites, e-commerce experiences and thoughtful business applications with React, Next.js, Node.js and Laravel.',
+  title: 'Ninson Dobiyas — Full Stack Developer & Cloud/DevOps Engineer',
+  description: 'Full stack developer and cloud/DevOps engineer based in Dubai. Web applications, Linux, Docker, GitHub CI/CD, cloud-hosted ERP and production support.',
   openGraph: {
-    title: 'Ninson Dobiyas — Full Stack Developer',
-    description: 'Thoughtful interfaces. Solid engineering. A little extra on the details.',
+    title: 'Ninson Dobiyas — Full Stack Developer & Cloud/DevOps Engineer',
+    description: 'From thoughtful interfaces to cloud deployments. Full stack development, DevOps and production support.',
     type: 'website',
   },
   icons: { icon: '/icon.svg' },

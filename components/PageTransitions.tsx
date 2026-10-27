@@ -83,5 +83,5 @@ export default function PageTransitions({ children }: { children: ReactNode }) {
     } }).to(curtain.current, { yPercent: 0, borderRadius: 0, duration: .65, ease: 'power3.inOut' })
       .to(title.current, { y: 0, opacity: 1, duration: .35 }, .25);
   };
-  return <Navigation.Provider value={navigate}><div ref={content}>{children}</div><div className="route-curtain" ref={curtain} aria-hidden="true"><span className="curtain-brand">NINSON DOBIYAS <span><ArrowUpRight size={30} aria-hidden="true"/></span></span><span className="curtain-title" ref={title}>Hello. I’m Ninson.</span><span className="curtain-footer">FULL STACK DEVELOPER · DUBAI, UAE</span></div><noscript><style>{'.route-curtain{display:none!important}'}</style></noscript></Navigation.Provider>;
+  return <Navigation.Provider value={navigate}><div ref={content}>{children}</div><div className="route-curtain" ref={curtain} aria-hidden="true"><span className="curtain-brand">NINSON DOBIYAS <span><ArrowUpRight size={30} aria-hidden="true"/></span></span><span className="curtain-title" ref={title}>Hello. I’m Ninson.</span><span className="curtain-footer">FULL STACK DEVELOPMENT · CLOUD / DEVOPS · DUBAI, UAE</span></div><noscript><style>{'.route-curtain{display:none!important}'}</style></noscript></Navigation.Provider>;
 }
