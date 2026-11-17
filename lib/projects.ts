@@ -22,5 +22,6 @@ const projectDetails: Project[] = [
   {id:21,slug:'mojito',title:'Mojito Cocktails',category:'Explorations',label:'CREATIVE DEVELOPMENT',description:'A cocktail website exploration with a focus on visual presentation.',stack:['Creative development'],url:'https://mojito-cocktails-zv8p.vercel.app/',repository:'Mojito-Cocktails',featured:false},
 ];
 export const projects: Project[] = projectDetails.map(project => ({ ...project, ...suppliedProjectMedia[project.slug] }));
-export const featuredProjects = projects.filter(project => project.featured);
+const featuredOrder = ['knauf', 'namariq-commerce', 'skyline', 'zentry'];
+export const featuredProjects = projects.filter(project => project.featured).sort((a,b) => featuredOrder.indexOf(a.slug) - featuredOrder.indexOf(b.slug));
 export const galleryProjects = projects.filter(project => !project.featured);
