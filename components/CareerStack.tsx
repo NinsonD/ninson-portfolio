@@ -4,9 +4,9 @@ import { useRef, useState, type PointerEvent } from 'react';
 import { ArrowLeft, ArrowRight, Code2, Headset, Workflow } from 'lucide-react';
 
 const roles = [
+  { label: 'FDE', title: 'Forward Deployed Engineering', quip: 'Less handoff. More hands-on.', Icon: Workflow, lines: ['understand → build', 'integrate → deploy', 'support → improve'] },
   { label: 'Build', title: 'Full Stack Development', quip: 'Frontend chemistry. Backend commitment.', Icon: Code2, lines: ['interface.render()', 'api.connect()', 'ideas.ship()'] },
   { label: 'Support', title: 'IT & Application Support', quip: 'Your systems deserve a little TLC.', Icon: Headset, lines: ['Users connected', 'Business apps supported', 'The printer? We’re talking.'] },
-  { label: 'Deploy', title: 'Junior DevOps & Deployment', quip: 'I believe in long-term deployments.', Icon: Workflow, lines: ['commit → build', 'release → deploy', 'support → repeat'] },
 ];
 
 export default function CareerStack() {
