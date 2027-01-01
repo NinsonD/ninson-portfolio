@@ -1,11 +1,12 @@
+import { newProjects } from './new-projects';
 import { suppliedProjectMedia } from './project-media';
 
 export type ProjectCategory = 'Websites' | 'Applications' | 'Explorations';
-export type ProjectMedia = { kind: 'image' | 'video'; src: string; alt: string; poster?: string };
+export type ProjectMedia = { kind: 'image' | 'video'; src: string; alt: string; poster?: string; width?: number; height?: number };
 export type Project = {
   id: number; slug: string; title: string; category: ProjectCategory;
   label: string; description: string; stack: string[]; url: string;
-  repository: string; featured: boolean; note?: string; media?: ProjectMedia; gallery?: ProjectMedia[]; mobileGallery?: { src: string; alt: string; width: number; height: number }[];
+  repository: string; featured: boolean; note?: string; linkLabel?: string; overview?: string; highlights?: string[]; media?: ProjectMedia; gallery?: ProjectMedia[]; mobileGallery?: { src: string; alt: string; width: number; height: number }[];
 };
 
 const projectDetails: Project[] = [
@@ -21,7 +22,7 @@ const projectDetails: Project[] = [
   {id:25,slug:'ark',title:'ARK Packaging Industries',category:'Websites',label:'MANUFACTURING WEBSITE',description:'A responsive corporate presence for a UAE packaging manufacturer.',stack:['Corporate website','Client work'],url:'https://arkpackindustries.com/',repository:'AKG',featured:false},
   {id:21,slug:'mojito',title:'Mojito Cocktails',category:'Explorations',label:'CREATIVE DEVELOPMENT',description:'A cocktail website exploration with a focus on visual presentation.',stack:['Creative development'],url:'https://mojito-cocktails-zv8p.vercel.app/',repository:'Mojito-Cocktails',featured:false},
 ];
-export const projects: Project[] = projectDetails.map(project => ({ ...project, ...suppliedProjectMedia[project.slug] }));
+export const projects: Project[] = [...newProjects, ...projectDetails].map(project => ({ ...project, ...suppliedProjectMedia[project.slug] }));
 const featuredOrder = ['knauf', 'namariq-commerce', 'skyline', 'zentry'];
 export const featuredProjects = projects.filter(project => project.featured).sort((a,b) => featuredOrder.indexOf(a.slug) - featuredOrder.indexOf(b.slug));
 export const galleryProjects = projects.filter(project => !project.featured);

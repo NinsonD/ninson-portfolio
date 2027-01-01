@@ -51,3 +51,11 @@ Replaced Unicode arrow and starburst ornaments with inline SVGs across the wordm
 Added Cloud & DevOps Engineer alongside Full Stack Developer in the hero, intro, About, contact, transition footer and page metadata. Added Linux, Docker, GitHub CI/CD, cloud hosting, DNS/SSL and server-support icon tiles. Infrastructure responsibilities remain under the existing Al Namariq role; its start date is corrected to the user's previously confirmed July 2025. Scope reflects the previously confirmed two-person IT team, Oracle-hosted Frappe and local Focus server support, without introducing unconfirmed cloud vendors or certifications.
 
 Production build passed. Browser checked the headline and Cloud & DevOps group at 390px, with all new logos loaded, no horizontal overflow and no console errors. Desktop layout also reviewed.
+
+## Expanded projects and LinkedIn synchronization
+
+- Added four verified project case studies, bringing the portfolio total to 15 while preserving the four featured selections.
+- Added an Applications archive filter and derived navigation/archive counts from project data.
+- Confirmed four application rows in the filter, each new route's title/link/status/highlights, SupplyDesk image loading, and no horizontal overflow at 390px. No browser warnings/errors were captured in the inspected sequence.
+- Verified LinkedIn contained the 11 newly added entries plus its four existing projects, with 15 distinct edit-project labels. Dates and unconfirmed metrics were not invented; existing entries remained intact.
+- Case-study sources: https://github.com/NinsonD/namariq-supplydesk ; https://github.com/NinsonD/erp-partner-portal-showcase ; https://github.com/NinsonD/al-namariq-quotation-system ; https://github.com/NinsonD/gypsum-acoustic-calculator .
